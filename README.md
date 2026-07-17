@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm a full-stack web and mobile developer from Brazil!
+
+- 🔭 I’m currently working on building my personal website and portfolio
 <!--
 **Dmendes42/Dmendes42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
